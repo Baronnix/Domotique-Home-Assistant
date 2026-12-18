@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Mes applications</title>
+  <style>
+    :root {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: CanvasText;
+      background: Canvas;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 2rem 1rem; }
+    main { width: min(100%, 980px); margin: 0 auto; }
+    header { margin-bottom: 1.5rem; }
+    h1 { margin: 0 0 .4rem; font-size: clamp(1.8rem, 5vw, 2.5rem); }
+    .intro, .hint { color: color-mix(in srgb, CanvasText 68%, transparent); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+      gap: 1rem;
+    }
+    .site {
+      display: block;
+      padding: 1.2rem;
+      border: 1px solid color-mix(in srgb, CanvasText 18%, transparent);
+      border-radius: 14px;
+      color: inherit;
+      text-decoration: none;
+      background: color-mix(in srgb, CanvasText 4%, Canvas);
+      transition: transform .15s ease, border-color .15s ease;
+    }
+    .site:hover, .site:focus-visible {
+      transform: translateY(-2px);
+      border-color: #3b82f6;
+      outline: none;
+    }
+    .site h2 { margin: 0 0 .45rem; font-size: 1.15rem; }
+    .site p { margin: 0; line-height: 1.45; color: color-mix(in srgb, CanvasText 68%, transparent); }
+    .empty, .error {
+      padding: 1rem;
+      border-radius: 12px;
+      background: color-mix(in srgb, CanvasText 5%, Canvas);
+    }
+    footer { margin-top: 1.5rem; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Mes applications</h1>
+      <p class="intro">Retrouvez ici les applications hébergées sur Home Assistant.</p>
+    </header>
+
+    <section id="sites" class="grid" aria-live="polite">
+      <p class="hint">Chargement des applications…</p>
+    </section>
+
+    <footer class="hint">
+      Pour ajouter une application, créez son dossier directement dans <code>/config/www/</code>,
+      puis ajoutez-la dans le fichier <code>sites.json</code>.
+    </footer>
+  </main>
+
+  <script>
+    async function loadSites() {
+      const container = document.getElementById("sites");
+
+      try {
+        const response = await fetch("./sites.json", { cache: "no-store" });
+        if (!response.ok) {
+          throw new Error("Impossible de charger sites.json (HTTP " + response.status + ").");
+        }
+
+        const sites = await response.json();
+        if (!Array.isArray(sites)) {
+          throw new Error("Le fichier sites.json doit contenir une liste.");
+        }
+
+        container.replaceChildren();
+
+        const validSites = sites.filter(site =>
+          site &&
+          typeof site.folder === "string" &&
+          /^[a-zA-Z0-9_-]+$/.test(site.folder)
+        );
+
+        if (validSites.length === 0) {
+          const message = document.createElement("p");
+          message.className = "empty";
+          message.textContent = "Aucune application n’est encore configurée. Ajoutez un dossier et une entrée dans sites.json.";
+          container.append(message);
+          return;
+        }
+
+        for (const site of validSites) {
+          const link = document.createElement("a");
+          link.className = "site";
+          link.href = "./" + encodeURIComponent(site.folder) + "/index.html";
+
+          const title = document.createElement("h2");
+          title.textContent = site.name || site.folder;
+
+          const description = document.createElement("p");
+          description.textContent = site.description || "Ouvrir cette application";
+
+          link.append(title, description);
+          container.append(link);
+        }
+      } catch (error) {
+        container.replaceChildren();
+        const message = document.createElement("p");
+        message.className = "error";
+        message.textContent = error.message + " Vérifiez que sites.json existe à côté de index.html et que son contenu est un JSON valide.";
+        container.append(message);
+      }
+    }
+
+    loadSites();
+  </script>
+</body>
+</html>

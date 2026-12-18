@@ -1,0 +1,1435 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-17T08:20:44.506Z",
+  "games": [
+    {
+      "id": "concept-001",
+      "name": "Concept",
+      "description": "Faites deviner un mot en plaçant des icônes sur un plateau.",
+      "durationMin": 40,
+      "durationMax": 50,
+      "playersMin": 4,
+      "playersMax": 12,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Ambiance",
+        "Déduction",
+        "Famille"
+      ],
+      "mechanics": [
+        "Association d'idées",
+        "Indices",
+        "Communication non verbale"
+      ],
+      "themes": [
+        "Imagination",
+        "Objets et concepts"
+      ]
+    },
+    {
+      "id": "esquisse-002",
+      "name": "Esquisse",
+      "description": "Dessinez, devinez et faites circuler vos croquis autour de la table.",
+      "durationMin": 30,
+      "durationMax": 45,
+      "playersMin": 4,
+      "playersMax": 8,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Ambiance",
+        "Créativité",
+        "Famille"
+      ],
+      "mechanics": [
+        "Dessin",
+        "Transmission",
+        "Interprétation"
+      ],
+      "themes": [
+        "Dessin",
+        "Humour"
+      ]
+    },
+    {
+      "id": "bang-003",
+      "name": "Bang!",
+      "description": "Dans l'Ouest, shérif et hors-la-loi s'affrontent à coups de cartes.",
+      "durationMin": 20,
+      "durationMax": 40,
+      "playersMin": 4,
+      "playersMax": 7,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Jeu de cartes",
+        "Bluff",
+        "Ambiance"
+      ],
+      "mechanics": [
+        "Rôles cachés",
+        "Gestion de main",
+        "Attaque"
+      ],
+      "themes": [
+        "Far West",
+        "Shérifs et hors-la-loi"
+      ]
+    },
+    {
+      "id": "instable-licorne-004",
+      "name": "Instable Licorne",
+      "description": "Recrutez des licornes et sabotez vos rivaux pour bâtir une écurie.",
+      "durationMin": 30,
+      "durationMax": 45,
+      "playersMin": 2,
+      "playersMax": 8,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Jeu de cartes",
+        "Familial",
+        "Confrontation"
+      ],
+      "mechanics": [
+        "Collection",
+        "Gestion de main",
+        "Attaque"
+      ],
+      "themes": [
+        "Licornes",
+        "Fantaisie"
+      ]
+    },
+    {
+      "id": "loup-garou-005",
+      "name": "Loup-garou",
+      "description": "Villageois et loups-garous tentent de démasquer l'équipe adverse.",
+      "durationMin": 30,
+      "durationMax": 60,
+      "playersMin": 8,
+      "playersMax": 18,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Ambiance",
+        "Bluff",
+        "Déduction"
+      ],
+      "mechanics": [
+        "Rôles cachés",
+        "Discussion",
+        "Vote"
+      ],
+      "themes": [
+        "Village",
+        "Loups-garous",
+        "Fantastique"
+      ]
+    },
+    {
+      "id": "mysterium-006",
+      "name": "Mysterium",
+      "description": "Un fantôme guide les médiums par des visions pour résoudre un meurtre.",
+      "durationMin": 42,
+      "durationMax": 60,
+      "playersMin": 2,
+      "playersMax": 7,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Coopératif",
+        "Déduction",
+        "Narratif"
+      ],
+      "mechanics": [
+        "Interprétation d'images",
+        "Communication limitée",
+        "Déduction"
+      ],
+      "themes": [
+        "Fantômes",
+        "Enquête",
+        "Manoir hanté"
+      ]
+    },
+    {
+      "id": "six-qui-prend-007",
+      "name": "Six qui prend",
+      "description": "Jouez vos cartes au bon moment pour éviter de récolter des têtes de bœuf.",
+      "durationMin": 30,
+      "durationMax": 45,
+      "playersMin": 2,
+      "playersMax": 10,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Jeu de cartes",
+        "Familial",
+        "Ambiance"
+      ],
+      "mechanics": [
+        "Placement de cartes",
+        "Prise de risque",
+        "Gestion de main"
+      ],
+      "themes": [
+        "Bœufs",
+        "Ferme"
+      ]
+    },
+    {
+      "id": "complots-008",
+      "name": "Complots",
+      "description": "Bluffez, éliminez des rivaux et prenez le contrôle de la cour.",
+      "durationMin": 15,
+      "durationMax": 30,
+      "playersMin": 2,
+      "playersMax": 8,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Jeu de cartes",
+        "Bluff",
+        "Confrontation"
+      ],
+      "mechanics": [
+        "Rôles cachés",
+        "Bluff",
+        "Gestion de ressources"
+      ],
+      "themes": [
+        "Intrigues",
+        "Pouvoir",
+        "Cour royale"
+      ]
+    },
+    {
+      "id": "codenames-images-009",
+      "name": "Codenames Images",
+      "description": "Deux équipes identifient les bonnes images grâce aux indices d'un maître-espion.",
+      "durationMin": 15,
+      "durationMax": 30,
+      "playersMin": 2,
+      "playersMax": 8,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Équipes",
+        "Déduction",
+        "Ambiance"
+      ],
+      "mechanics": [
+        "Association d'idées",
+        "Indices",
+        "Déduction"
+      ],
+      "themes": [
+        "Espionnage",
+        "Mots secrets"
+      ]
+    },
+    {
+      "id": "thats-not-a-hat-010",
+      "name": "That's Not a Hat",
+      "description": "Mémorisez les cadeaux échangés et bluffez sans vous faire prendre.",
+      "durationMin": 15,
+      "durationMax": 20,
+      "playersMin": 3,
+      "playersMax": 8,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Ambiance",
+        "Mémoire",
+        "Bluff"
+      ],
+      "mechanics": [
+        "Mémoire",
+        "Échange",
+        "Bluff"
+      ],
+      "themes": [
+        "Cadeaux",
+        "Objets du quotidien"
+      ]
+    },
+    {
+      "id": "burger-quiz-011",
+      "name": "Burger Quiz",
+      "description": "Affrontez-vous en équipes dans des questions décalées sur tous les sujets.",
+      "durationMin": 20,
+      "durationMax": 40,
+      "playersMin": 2,
+      "playersMax": 7,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Quiz",
+        "Équipes",
+        "Ambiance"
+      ],
+      "mechanics": [
+        "Questions-réponses",
+        "Connaissances",
+        "Défis"
+      ],
+      "themes": [
+        "Cuisine",
+        "Culture générale",
+        "Émission télévisée"
+      ]
+    },
+    {
+      "id": "resistance-012",
+      "name": "Résistance",
+      "description": "Résistants et espions cachés votent des missions et tentent de démasquer l'autre camp.",
+      "durationMin": 30,
+      "durationMax": 45,
+      "playersMin": 5,
+      "playersMax": 10,
+      "ageMin": 13,
+      "ageMax": 99,
+      "genres": [
+        "Bluff",
+        "Équipes",
+        "Déduction"
+      ],
+      "mechanics": [
+        "Rôles cachés",
+        "Vote",
+        "Discussion"
+      ],
+      "themes": [
+        "Espionnage",
+        "Résistance",
+        "Trahison"
+      ]
+    },
+    {
+      "id": "dominion-013",
+      "name": "Dominion",
+      "description": "Construisez votre paquet de cartes pour développer un royaume toujours plus puissant.",
+      "durationMin": 30,
+      "durationMax": 40,
+      "playersMin": 2,
+      "playersMax": 4,
+      "ageMin": 13,
+      "ageMax": 99,
+      "genres": [
+        "Stratégie",
+        "Jeu de cartes"
+      ],
+      "mechanics": [
+        "Deck-building",
+        "Gestion de main",
+        "Achat de cartes"
+      ],
+      "themes": [
+        "Royaume",
+        "Moyen Âge",
+        "Développement"
+      ]
+    },
+    {
+      "id": "small-world-014",
+      "name": "Small World",
+      "description": "Choisissez des peuples fantastiques et étendez votre empire sur un monde trop petit.",
+      "durationMin": 40,
+      "durationMax": 80,
+      "playersMin": 2,
+      "playersMax": 5,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Stratégie",
+        "Conquête",
+        "Familial"
+      ],
+      "mechanics": [
+        "Contrôle de territoire",
+        "Pouvoirs asymétriques",
+        "Gestion de ressources"
+      ],
+      "themes": [
+        "Peuples fantastiques",
+        "Conquête",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "seven-wonders-015",
+      "name": "7 Wonders",
+      "description": "Développez une cité antique en sélectionnant des cartes à chaque âge.",
+      "durationMin": 30,
+      "durationMax": 40,
+      "playersMin": 3,
+      "playersMax": 7,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Jeu de cartes",
+        "Stratégie",
+        "Civilisation"
+      ],
+      "mechanics": [
+        "Collection",
+        "Draft",
+        "Développement"
+      ],
+      "themes": [
+        "Antiquité",
+        "Merveilles",
+        "Civilisations"
+      ]
+    },
+    {
+      "id": "boursicocotte-016",
+      "name": "Boursicocotte",
+      "description": "Achetez et échangez des animaux pour réunir les meilleures collections.",
+      "durationMin": 30,
+      "durationMax": 45,
+      "playersMin": 3,
+      "playersMax": 5,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Enchères",
+        "Familial"
+      ],
+      "mechanics": [
+        "Enchères",
+        "Collection de sets",
+        "Négociation"
+      ],
+      "themes": [
+        "Animaux de la ferme",
+        "Commerce"
+      ]
+    },
+    {
+      "id": "sheet-happens-017",
+      "name": "Sheet Happens",
+      "description": "Classez des situations improbables selon leur niveau de galère.",
+      "durationMin": 20,
+      "durationMax": 30,
+      "playersMin": 2,
+      "playersMax": 8,
+      "ageMin": 18,
+      "ageMax": 99,
+      "genres": [
+        "Ambiance",
+        "Jeu de cartes"
+      ],
+      "mechanics": [
+        "Classement",
+        "Déduction",
+        "Prise de risque"
+      ],
+      "themes": [
+        "Humour",
+        "Situations improbables"
+      ]
+    },
+    {
+      "id": "love-letter-018",
+      "name": "Love Letter",
+      "description": "Jouez vos cartes avec finesse pour faire parvenir votre lettre à la princesse.",
+      "durationMin": 15,
+      "durationMax": 20,
+      "playersMin": 2,
+      "playersMax": 6,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Jeu de cartes",
+        "Déduction",
+        "Bluff"
+      ],
+      "mechanics": [
+        "Gestion de main",
+        "Déduction",
+        "Attaque"
+      ],
+      "themes": [
+        "Cour royale",
+        "Romance"
+      ]
+    },
+    {
+      "id": "stupid-vautour-019",
+      "name": "Stupid Vautour",
+      "description": "Choisissez vos cartes pour gagner des souris et éviter les vautours.",
+      "durationMin": 15,
+      "durationMax": 25,
+      "playersMin": 2,
+      "playersMax": 5,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Jeu de cartes",
+        "Familial"
+      ],
+      "mechanics": [
+        "Enchères",
+        "Prise de risque",
+        "Gestion de main"
+      ],
+      "themes": [
+        "Animaux",
+        "Souris et vautours"
+      ]
+    },
+    {
+      "id": "bonanza-020",
+      "name": "Bonanza",
+      "description": "Cultivez et échangez des haricots pour vendre vos récoltes au meilleur moment.",
+      "durationMin": 30,
+      "durationMax": 45,
+      "playersMin": 3,
+      "playersMax": 5,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Jeu de cartes",
+        "Négociation",
+        "Familial"
+      ],
+      "mechanics": [
+        "Négociation",
+        "Collection de sets",
+        "Gestion de main"
+      ],
+      "themes": [
+        "Haricots",
+        "Agriculture"
+      ]
+    },
+    {
+      "id": "complots-2-021",
+      "name": "Complots 2",
+      "description": "Bluffez et utilisez les pouvoirs de personnages pour prendre l'avantage.",
+      "durationMin": 15,
+      "durationMax": 30,
+      "playersMin": 2,
+      "playersMax": 8,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Jeu de cartes",
+        "Bluff",
+        "Confrontation"
+      ],
+      "mechanics": [
+        "Rôles cachés",
+        "Bluff",
+        "Gestion de ressources"
+      ],
+      "themes": [
+        "Intrigues",
+        "Pouvoir",
+        "Cour royale"
+      ]
+    },
+    {
+      "id": "complot-022",
+      "name": "Complot",
+      "description": "Anticipez les intentions adverses et manœuvrez pour imposer votre influence.",
+      "durationMin": 15,
+      "durationMax": 30,
+      "playersMin": 2,
+      "playersMax": 8,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Jeu de cartes",
+        "Bluff",
+        "Confrontation"
+      ],
+      "mechanics": [
+        "Rôles cachés",
+        "Bluff",
+        "Déduction"
+      ],
+      "themes": [
+        "Intrigues",
+        "Pouvoir",
+        "Cour royale"
+      ]
+    },
+    {
+      "id": "corsaire-023",
+      "name": "Corsaire",
+      "description": "Partez en mer, récupérez des butins et prenez garde aux équipages rivaux.",
+      "durationMin": 20,
+      "durationMax": 30,
+      "playersMin": 2,
+      "playersMax": 4,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Jeu de cartes",
+        "Familial",
+        "Confrontation"
+      ],
+      "mechanics": [
+        "Gestion de main",
+        "Prise de risque",
+        "Attaque"
+      ],
+      "themes": [
+        "Pirates",
+        "Trésors"
+      ]
+    },
+    {
+      "id": "skulls-024",
+      "name": "Skulls",
+      "description": "Misez sur votre audace, bluffez et révélez les cartes sans tomber sur un crâne.",
+      "durationMin": 15,
+      "durationMax": 45,
+      "playersMin": 3,
+      "playersMax": 6,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Bluff",
+        "Ambiance"
+      ],
+      "mechanics": [
+        "Bluff",
+        "Enchères",
+        "Prise de risque"
+      ],
+      "themes": [
+        "Crânes",
+        "Fleurs"
+      ]
+    },
+    {
+      "id": "anabi-025",
+      "name": "Hanabi",
+      "description": "Coopérez avec des indices limités pour créer un feu d'artifice réussi.",
+      "durationMin": 20,
+      "durationMax": 30,
+      "playersMin": 2,
+      "playersMax": 5,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Coopératif",
+        "Déduction",
+        "Jeu de cartes"
+      ],
+      "mechanics": [
+        "Communication limitée",
+        "Déduction",
+        "Gestion de main"
+      ],
+      "themes": [
+        "Feux d'artifice",
+        "Coopération"
+      ]
+    },
+    {
+      "id": "bluff-party-026",
+      "name": "Bluff Party",
+      "description": "Réalisez discrètement des défis absurdes sans vous faire démasquer.",
+      "durationMin": 20,
+      "durationMax": 45,
+      "playersMin": 4,
+      "playersMax": 10,
+      "ageMin": 12,
+      "ageMax": 99,
+      "genres": [
+        "Ambiance",
+        "Bluff",
+        "Party game"
+      ],
+      "mechanics": [
+        "Défis",
+        "Observation",
+        "Bluff"
+      ],
+      "themes": [
+        "Humour",
+        "Défis"
+      ]
+    },
+    {
+      "id": "bazaar-bizarre-027",
+      "name": "Bazaar Bizarre",
+      "description": "Observez les objets et soyez le plus rapide à repérer la bonne combinaison.",
+      "durationMin": 15,
+      "durationMax": 25,
+      "playersMin": 2,
+      "playersMax": 8,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Ambiance",
+        "Familial",
+        "Adresse"
+      ],
+      "mechanics": [
+        "Observation",
+        "Reconnaissance visuelle",
+        "Dextérité"
+      ],
+      "themes": [
+        "Objets",
+        "Marché"
+      ]
+    },
+    {
+      "id": "double-028",
+      "name": "Double",
+      "description": "Repérez le symbole commun entre deux cartes avant les autres joueurs.",
+      "durationMin": 10,
+      "durationMax": 15,
+      "playersMin": 2,
+      "playersMax": 8,
+      "ageMin": 6,
+      "ageMax": 99,
+      "genres": [
+        "Ambiance",
+        "Familial",
+        "Adresse"
+      ],
+      "mechanics": [
+        "Observation",
+        "Reconnaissance visuelle",
+        "Rapidité"
+      ],
+      "themes": [
+        "Symboles",
+        "Objets"
+      ]
+    },
+    {
+      "id": "saboteur-029",
+      "name": "Saboteur",
+      "description": "Creusez vers l'or tout en démasquant les saboteurs cachés parmi les mineurs.",
+      "durationMin": 30,
+      "durationMax": 45,
+      "playersMin": 3,
+      "playersMax": 10,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Jeu de cartes",
+        "Bluff",
+        "Équipes"
+      ],
+      "mechanics": [
+        "Rôles cachés",
+        "Placement de cartes",
+        "Déduction"
+      ],
+      "themes": [
+        "Mines",
+        "Recherche d'or"
+      ]
+    },
+    {
+      "id": "times-up-party-030",
+      "name": "Time's Up Party",
+      "description": "Faites deviner des personnages en parlant, avec un mot puis par le mime.",
+      "durationMin": 40,
+      "durationMax": 60,
+      "playersMin": 4,
+      "playersMax": 12,
+      "ageMin": 12,
+      "ageMax": 99,
+      "genres": [
+        "Ambiance",
+        "Équipes",
+        "Party game"
+      ],
+      "mechanics": [
+        "Indices",
+        "Mime",
+        "Mémoire"
+      ],
+      "themes": [
+        "Personnages",
+        "Culture générale"
+      ]
+    },
+    {
+      "id": "risk-031",
+      "name": "Risk",
+      "description": "Déployez vos armées, concluez des alliances et conquérez des territoires.",
+      "durationMin": 90,
+      "durationMax": 180,
+      "playersMin": 2,
+      "playersMax": 6,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Stratégie",
+        "Conquête",
+        "Négociation"
+      ],
+      "mechanics": [
+        "Contrôle de territoire",
+        "Lancers de dés",
+        "Attaque"
+      ],
+      "themes": [
+        "Guerre",
+        "Carte du monde"
+      ]
+    },
+    {
+      "id": "unlock-032",
+      "name": "Unlock!",
+      "description": "Résolvez des énigmes et combinez des cartes pour vous évader à temps.",
+      "durationMin": 45,
+      "durationMax": 75,
+      "playersMin": 1,
+      "playersMax": 6,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Coopératif",
+        "Énigmes",
+        "Aventure"
+      ],
+      "mechanics": [
+        "Énigmes",
+        "Indices",
+        "Coopération"
+      ],
+      "themes": [
+        "Évasion",
+        "Aventure"
+      ]
+    },
+    {
+      "id": "abyss-033",
+      "name": "Abyss",
+      "description": "Recrutez des alliés sous-marins et gagnez de l'influence dans les profondeurs.",
+      "durationMin": 45,
+      "durationMax": 60,
+      "playersMin": 2,
+      "playersMax": 4,
+      "ageMin": 14,
+      "ageMax": 99,
+      "genres": [
+        "Stratégie",
+        "Gestion",
+        "Familial"
+      ],
+      "mechanics": [
+        "Collection de sets",
+        "Enchères",
+        "Gestion de ressources"
+      ],
+      "themes": [
+        "Océan",
+        "Royaume sous-marin"
+      ]
+    },
+    {
+      "id": "esquisse-accent-034",
+      "name": "Esquissé",
+      "description": "Faites circuler dessins et devinettes pour découvrir les déformations du message.",
+      "durationMin": 30,
+      "durationMax": 45,
+      "playersMin": 4,
+      "playersMax": 8,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Ambiance",
+        "Créativité",
+        "Famille"
+      ],
+      "mechanics": [
+        "Dessin",
+        "Transmission",
+        "Interprétation"
+      ],
+      "themes": [
+        "Dessin",
+        "Humour"
+      ]
+    },
+    {
+      "id": "seven-wonders-duel-035",
+      "name": "7 Wonders Duel",
+      "description": "Développez une civilisation antique et rivalisez pour dominer votre adversaire.",
+      "durationMin": 30,
+      "durationMax": 30,
+      "playersMin": 2,
+      "playersMax": 2,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Jeu à deux",
+        "Stratégie",
+        "Civilisation"
+      ],
+      "mechanics": [
+        "Draft",
+        "Développement",
+        "Affrontement"
+      ],
+      "themes": [
+        "Antiquité",
+        "Civilisations",
+        "Guerre"
+      ]
+    },
+    {
+      "id": "carcassonne-036",
+      "name": "Carcassonne",
+      "description": "Placez des tuiles pour agrandir les paysages et marquer des points.",
+      "durationMin": 30,
+      "durationMax": 45,
+      "playersMin": 2,
+      "playersMax": 5,
+      "ageMin": 7,
+      "ageMax": 99,
+      "genres": [
+        "Stratégie",
+        "Familial",
+        "Placement de tuiles"
+      ],
+      "mechanics": [
+        "Placement de tuiles",
+        "Contrôle de territoire",
+        "Collection"
+      ],
+      "themes": [
+        "Paysages",
+        "Moyen Âge"
+      ]
+    },
+    {
+      "id": "monsieur-jack-037",
+      "name": "Monsieur Jack",
+      "description": "Enquêteur et fugitif jouent au chat et à la souris dans les rues de Londres.",
+      "durationMin": 30,
+      "durationMax": 45,
+      "playersMin": 2,
+      "playersMax": 2,
+      "ageMin": 9,
+      "ageMax": 99,
+      "genres": [
+        "Jeu à deux",
+        "Déduction",
+        "Enquête"
+      ],
+      "mechanics": [
+        "Déduction",
+        "Mouvement sur plateau",
+        "Rôles asymétriques"
+      ],
+      "themes": [
+        "Londres",
+        "Enquête",
+        "Jack l'Éventreur"
+      ]
+    },
+    {
+      "id": "timeline-038",
+      "name": "Timeline",
+      "description": "Placez vos cartes dans l'ordre chronologique et testez vos connaissances.",
+      "durationMin": 15,
+      "durationMax": 20,
+      "playersMin": 2,
+      "playersMax": 8,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Quiz",
+        "Familial",
+        "Éducation"
+      ],
+      "mechanics": [
+        "Chronologie",
+        "Connaissances",
+        "Placement de cartes"
+      ],
+      "themes": [
+        "Histoire",
+        "Événements"
+      ]
+    },
+    {
+      "id": "lupin-enigmes-2-039",
+      "name": "Lupin la boîte à énigmes 2",
+      "description": "Résolvez une série d'énigmes et suivez les indices laissés par Lupin.",
+      "durationMin": 30,
+      "durationMax": 60,
+      "playersMin": 1,
+      "playersMax": 6,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Énigmes",
+        "Coopératif",
+        "Enquête"
+      ],
+      "mechanics": [
+        "Énigmes",
+        "Indices",
+        "Déduction"
+      ],
+      "themes": [
+        "Arsène Lupin",
+        "Mystère",
+        "Enquête"
+      ]
+    },
+    {
+      "id": "micromacro-trick-town-040",
+      "name": "MicroMacro Crime City Trick Town",
+      "description": "Explorez une grande carte illustrée pour élucider des affaires criminelles.",
+      "durationMin": 15,
+      "durationMax": 45,
+      "playersMin": 1,
+      "playersMax": 4,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Coopératif",
+        "Enquête",
+        "Déduction"
+      ],
+      "mechanics": [
+        "Observation",
+        "Indices",
+        "Déduction"
+      ],
+      "themes": [
+        "Crime",
+        "Ville",
+        "Enquête"
+      ]
+    },
+    {
+      "id": "acropolis-041",
+      "name": "Acropolis",
+      "description": "Bâtissez une cité antique en plaçant des quartiers sur plusieurs niveaux.",
+      "durationMin": 20,
+      "durationMax": 30,
+      "playersMin": 2,
+      "playersMax": 4,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Stratégie",
+        "Familial",
+        "Placement de tuiles"
+      ],
+      "mechanics": [
+        "Placement de tuiles",
+        "Construction de ville",
+        "Optimisation"
+      ],
+      "themes": [
+        "Antiquité",
+        "Cités grecques"
+      ]
+    },
+    {
+      "id": "cities-042",
+      "name": "Cities",
+      "description": "Aménagez une ville en respectant les objectifs et les contraintes du quartier.",
+      "durationMin": 20,
+      "durationMax": 40,
+      "playersMin": 2,
+      "playersMax": 4,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Stratégie",
+        "Familial",
+        "Placement de tuiles"
+      ],
+      "mechanics": [
+        "Placement de tuiles",
+        "Objectifs",
+        "Optimisation"
+      ],
+      "themes": [
+        "Urbanisme",
+        "Villes"
+      ]
+    },
+    {
+      "id": "akrotiri-043",
+      "name": "Akrotiri",
+      "description": "Naviguez en mer Égée et retrouvez des temples enfouis sur les îles.",
+      "durationMin": 45,
+      "durationMax": 60,
+      "playersMin": 2,
+      "playersMax": 2,
+      "ageMin": 13,
+      "ageMax": 99,
+      "genres": [
+        "Jeu à deux",
+        "Stratégie",
+        "Exploration"
+      ],
+      "mechanics": [
+        "Exploration",
+        "Navigation",
+        "Gestion de ressources"
+      ],
+      "themes": [
+        "Grèce antique",
+        "Archéologie",
+        "Mer Égée"
+      ]
+    },
+    {
+      "id": "wingspan-044",
+      "name": "Wingspan",
+      "description": "Attirez des oiseaux dans vos habitats et composez un écosystème performant.",
+      "durationMin": 40,
+      "durationMax": 70,
+      "playersMin": 1,
+      "playersMax": 5,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Stratégie",
+        "Gestion",
+        "Familial"
+      ],
+      "mechanics": [
+        "Construction de moteur",
+        "Collection de sets",
+        "Gestion de ressources"
+      ],
+      "themes": [
+        "Oiseaux",
+        "Nature",
+        "Écosystèmes"
+      ]
+    },
+    {
+      "id": "colt-express-045",
+      "name": "Colt Express",
+      "description": "Programmez vos actions pour braquer un train et échapper au marshal.",
+      "durationMin": 30,
+      "durationMax": 60,
+      "playersMin": 2,
+      "playersMax": 6,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Ambiance",
+        "Stratégie",
+        "Familial"
+      ],
+      "mechanics": [
+        "Programmation",
+        "Déplacement",
+        "Prise de risque"
+      ],
+      "themes": [
+        "Far West",
+        "Train",
+        "Braquage"
+      ]
+    },
+    {
+      "id": "captain-flip-046",
+      "name": "Captain Flip",
+      "description": "Recrutez votre équipage en révélant ou retournant des tuiles de personnages.",
+      "durationMin": 20,
+      "durationMax": 30,
+      "playersMin": 2,
+      "playersMax": 5,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Familial",
+        "Stratégie",
+        "Pirates"
+      ],
+      "mechanics": [
+        "Prise de risque",
+        "Placement de tuiles",
+        "Collection"
+      ],
+      "themes": [
+        "Pirates",
+        "Trésors",
+        "Bateaux"
+      ]
+    },
+    {
+      "id": "splendor-047",
+      "name": "Splendor",
+      "description": "Collectez des gemmes et développez votre réseau de commerce pour attirer les nobles.",
+      "durationMin": 30,
+      "durationMax": 40,
+      "playersMin": 2,
+      "playersMax": 4,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Stratégie",
+        "Familial",
+        "Gestion"
+      ],
+      "mechanics": [
+        "Gestion de ressources",
+        "Collection de sets",
+        "Construction de moteur"
+      ],
+      "themes": [
+        "Gemmes",
+        "Commerce",
+        "Renaissance"
+      ]
+    },
+    {
+      "id": "faraway-048",
+      "name": "Faraway",
+      "description": "Explorez un continent étrange en posant des cartes et en préparant le décompte.",
+      "durationMin": 15,
+      "durationMax": 30,
+      "playersMin": 2,
+      "playersMax": 6,
+      "ageMin": 10,
+      "ageMax": 99,
+      "genres": [
+        "Stratégie",
+        "Jeu de cartes",
+        "Exploration"
+      ],
+      "mechanics": [
+        "Placement de cartes",
+        "Collection de sets",
+        "Décompte inversé"
+      ],
+      "themes": [
+        "Continent fantastique",
+        "Exploration",
+        "Nature"
+      ]
+    },
+    {
+      "id": "aventuriers-rail-049",
+      "name": "Les Aventuriers du Rail",
+      "description": "Reliez des villes en construisant des lignes de chemin de fer sur la carte.",
+      "durationMin": 30,
+      "durationMax": 60,
+      "playersMin": 2,
+      "playersMax": 5,
+      "ageMin": 8,
+      "ageMax": 99,
+      "genres": [
+        "Familial",
+        "Stratégie",
+        "Construction de réseau"
+      ],
+      "mechanics": [
+        "Collection de sets",
+        "Placement de routes",
+        "Gestion de main"
+      ],
+      "themes": [
+        "Trains",
+        "Voyages",
+        "Chemins de fer"
+      ]
+    }
+  ],
+  "categories": {
+    "genres": [
+      "Ambiance",
+      "Déduction",
+      "Famille",
+      "Créativité",
+      "Jeu de cartes",
+      "Bluff",
+      "Familial",
+      "Confrontation",
+      "Coopératif",
+      "Narratif",
+      "Équipes",
+      "Quiz",
+      "Mémoire",
+      "Stratégie",
+      "Conquête",
+      "Civilisation",
+      "Enchères",
+      "Party game",
+      "Adresse",
+      "Éducation",
+      "Jeu à deux",
+      "Placement de tuiles",
+      "Enquête",
+      "Énigmes",
+      "Exploration",
+      "Gestion",
+      "Pirates",
+      "Construction de réseau",
+      "Négociation",
+      "Aventure"
+    ],
+    "mechanics": [
+      "Association d'idées",
+      "Indices",
+      "Communication non verbale",
+      "Dessin",
+      "Transmission",
+      "Interprétation",
+      "Rôles cachés",
+      "Gestion de main",
+      "Attaque",
+      "Collection",
+      "Discussion",
+      "Vote",
+      "Interprétation d'images",
+      "Communication limitée",
+      "Déduction",
+      "Placement de cartes",
+      "Prise de risque",
+      "Bluff",
+      "Gestion de ressources",
+      "Mémoire",
+      "Échange",
+      "Questions-réponses",
+      "Connaissances",
+      "Défis",
+      "Achat de cartes",
+      "Deck-building",
+      "Contrôle de territoire",
+      "Pouvoirs asymétriques",
+      "Draft",
+      "Développement",
+      "Enchères",
+      "Collection de sets",
+      "Négociation",
+      "Classement",
+      "Dextérité",
+      "Observation",
+      "Reconnaissance visuelle",
+      "Rapidité",
+      "Mime",
+      "Lancers de dés",
+      "Énigmes",
+      "Coopération",
+      "Mouvement sur plateau",
+      "Rôles asymétriques",
+      "Chronologie",
+      "Placement de tuiles",
+      "Construction de ville",
+      "Objectifs",
+      "Optimisation",
+      "Exploration",
+      "Navigation",
+      "Construction de moteur",
+      "Programmation",
+      "Déplacement",
+      "Placement de routes",
+      "Décompte inversé",
+      "Affrontement"
+    ],
+    "themes": [
+      "Imagination",
+      "Objets et concepts",
+      "Dessin",
+      "Humour",
+      "Far West",
+      "Shérifs et hors-la-loi",
+      "Licornes",
+      "Fantaisie",
+      "Village",
+      "Loups-garous",
+      "Fantastique",
+      "Fantômes",
+      "Enquête",
+      "Manoir hanté",
+      "Bœufs",
+      "Ferme",
+      "Intrigues",
+      "Pouvoir",
+      "Cour royale",
+      "Espionnage",
+      "Mots secrets",
+      "Cadeaux",
+      "Objets du quotidien",
+      "Cuisine",
+      "Culture générale",
+      "Émission télévisée",
+      "Résistance",
+      "Trahison",
+      "Royaume",
+      "Moyen Âge",
+      "Développement",
+      "Peuples fantastiques",
+      "Conquête",
+      "Fantasy",
+      "Antiquité",
+      "Merveilles",
+      "Civilisations",
+      "Animaux de la ferme",
+      "Commerce",
+      "Situations improbables",
+      "Romance",
+      "Animaux",
+      "Souris et vautours",
+      "Haricots",
+      "Agriculture",
+      "Pirates",
+      "Trésors",
+      "Crânes",
+      "Fleurs",
+      "Feux d'artifice",
+      "Coopération",
+      "Défis",
+      "Marché",
+      "Objets",
+      "Symboles",
+      "Mines",
+      "Recherche d'or",
+      "Personnages",
+      "Guerre",
+      "Carte du monde",
+      "Évasion",
+      "Aventure",
+      "Océan",
+      "Royaume sous-marin",
+      "Affrontement",
+      "Paysages",
+      "Londres",
+      "Jack l'Éventreur",
+      "Histoire",
+      "Événements",
+      "Arsène Lupin",
+      "Mystère",
+      "Crime",
+      "Ville",
+      "Urbanisme",
+      "Villes",
+      "Cités grecques",
+      "Grèce antique",
+      "Archéologie",
+      "Mer Égée",
+      "Oiseaux",
+      "Nature",
+      "Écosystèmes",
+      "Train",
+      "Braquage",
+      "Bateaux",
+      "Gemmes",
+      "Renaissance",
+      "Continent fantastique",
+      "Exploration",
+      "Voyages",
+      "Chemins de fer",
+      "Trains"
+    ]
+  }
+}

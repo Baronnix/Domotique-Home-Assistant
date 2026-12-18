@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11111b">
+  <meta name="description" content="Gérez et retrouvez facilement vos jeux de société.">
+  <title>La Ludothèque — bibliothèque de jeux</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page-glow page-glow-one" aria-hidden="true"></div>
+  <div class="page-glow page-glow-two" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="La Ludothèque, accueil">
+      <span class="brand-icon" aria-hidden="true">✦</span>
+      <span>LA <strong>LUDOTHÈQUE</strong></span>
+    </a>
+    <div class="top-actions">
+      <button class="button button-quiet" id="manage-categories" type="button">Catégories</button>
+      <button class="button button-primary" id="add-game" type="button"><span aria-hidden="true">＋</span> Ajouter un jeu</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> VOTRE COLLECTION, À PORTÉE DE MAIN</p>
+        <h1>La prochaine partie<br>commence <span>ici.</span></h1>
+        <p class="hero-subtitle">Tous vos jeux réunis. Trouvez le jeu parfait pour votre table.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="art-spark art-spark-one">✦</span>
+        <span class="art-spark art-spark-two">✧</span>
+        <div class="dice dice-back">✦</div>
+        <div class="dice dice-front"><span>●</span><span>●</span><span>●</span></div>
+      </div>
+    </section>
+
+    <section class="filter-panel panel" aria-labelledby="filters-heading">
+      <div class="section-heading filter-heading">
+        <div>
+          <p class="eyebrow">AFFINER LA SÉLECTION</p>
+          <h2 id="filters-heading">Trouver un jeu</h2>
+        </div>
+        <button class="button button-quiet button-small" id="toggle-filters" type="button" aria-expanded="true" aria-controls="filters-content">Réduire <span aria-hidden="true">⌃</span></button>
+      </div>
+      <div id="filters-content">
+        <div class="search-row">
+          <label class="field search-field">
+            <span>Nom du jeu</span>
+            <span class="input-wrap"><span class="input-icon" aria-hidden="true">⌕</span><input id="filter-name" type="search" placeholder="Ex. Les Aventuriers du rail"></span>
+          </label>
+          <label class="field search-field">
+            <span>Description</span>
+            <span class="input-wrap"><span class="input-icon" aria-hidden="true">⌕</span><input id="filter-description" type="search" placeholder="Rechercher un mot-clé…"></span>
+          </label>
+        </div>
+        <div class="filter-grid">
+          <fieldset class="filter-group">
+            <legend>Joueurs</legend>
+            <div class="range-fields">
+              <label class="field"><span>Minimum</span><input id="filter-players-min" type="number" min="1" step="1" placeholder="Dès"></label>
+              <label class="field"><span>Maximum</span><input id="filter-players-max" type="number" min="1" step="1" placeholder="Jusqu'à"></label>
+            </div>
+          </fieldset>
+          <fieldset class="filter-group">
+            <legend>Durée <small>en min</small></legend>
+            <div class="range-fields">
+              <label class="field"><span>Minimum</span><input id="filter-duration-min" type="number" min="0" step="1" placeholder="Dès"></label>
+              <label class="field"><span>Maximum</span><input id="filter-duration-max" type="number" min="0" step="1" placeholder="Jusqu'à"></label>
+            </div>
+          </fieldset>
+          <fieldset class="filter-group">
+            <legend>Âge <small>des joueurs</small></legend>
+            <div class="range-fields">
+              <label class="field"><span>Minimum</span><input id="filter-age-min" type="number" min="0" step="1" placeholder="Dès"></label>
+              <label class="field"><span>Maximum</span><input id="filter-age-max" type="number" min="0" step="1" placeholder="Jusqu'à"></label>
+            </div>
+          </fieldset>
+          <label class="strict-option"><input id="strict-filter" type="checkbox"><span class="custom-check"></span><span>Exclure les jeux aux données inconnues</span></label>
+        </div>
+        <div class="category-filters" id="category-filters"></div>
+        <div class="filter-footer">
+          <label class="field sort-field"><span>Trier par</span>
+            <select id="sort-games">
+              <option value="name-asc">Nom · A → Z</option>
+              <option value="name-desc">Nom · Z → A</option>
+              <option value="duration-asc">Durée · croissante</option>
+              <option value="duration-desc">Durée · décroissante</option>
+              <option value="players-asc">Joueurs · croissant</option>
+              <option value="players-desc">Joueurs · décroissant</option>
+            </select>
+          </label>
+          <button class="text-button" id="reset-filters" type="button">↺ Réinitialiser les filtres</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="library-section" aria-labelledby="library-heading">
+      <div class="library-heading">
+        <div>
+          <p class="eyebrow">SUR VOTRE ÉTAGÈRE</p>
+          <h2 id="library-heading">Votre bibliothèque</h2>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+      </div>
+      <div class="game-grid" id="game-list"></div>
+      <div class="empty-state panel" id="empty-state" hidden>
+        <span class="empty-icon" aria-hidden="true">✧</span>
+        <h3 id="empty-title">Votre étagère attend son premier jeu</h3>
+        <p id="empty-copy">Ajoutez vos jeux pour commencer à organiser vos prochaines parties.</p>
+        <button class="button button-primary" id="empty-add" type="button">＋ Ajouter un jeu</button>
+      </div>
+    </section>
+
+    <section class="backup-panel panel" aria-labelledby="backup-heading">
+      <div class="backup-copy">
+        <span class="backup-icon" aria-hidden="true">↗</span>
+        <div><p class="eyebrow">VOS DONNÉES, CHEZ VOUS</p><h2 id="backup-heading">Sauvegarde &amp; restauration</h2>
+          <p>Votre bibliothèque est enregistrée sur le serveur. Exportez-la pour garder une copie en lieu sûr.</p></div>
+      </div>
+      <div class="backup-actions">
+        <button class="button button-secondary" id="export-json" type="button">↓ Exporter en JSON</button>
+        <button class="button button-quiet" id="reload-api-data" type="button">↻ Recharger depuis le serveur</button>
+        <button class="button button-quiet" id="import-json" type="button">↑ Importer un JSON</button>
+        <input id="import-file" type="file" accept=".json,application/json" hidden>
+      </div>
+    </section>
+    <footer><span>LA LUDOTHÈQUE</span><span>Vos jeux. Vos soirées. Vos souvenirs.</span></footer>
+  </main>
+
+  <dialog class="modal" id="game-dialog" aria-labelledby="game-dialog-title">
+    <form id="game-form" novalidate>
+      <div class="modal-heading"><div><p class="eyebrow">VOTRE COLLECTION</p><h2 id="game-dialog-title">Ajouter un jeu</h2></div>
+        <button class="icon-button" type="button" data-close="game-dialog" aria-label="Fermer">×</button></div>
+      <div class="modal-body">
+        <div class="form-grid">
+          <label class="field field-wide"><span>Nom du jeu <b>*</b></span><input name="name" required maxlength="120" placeholder="Le nom de votre jeu"></label>
+          <label class="field field-wide"><span>Description <small>facultatif</small></span><textarea name="description" rows="3" maxlength="2000" placeholder="Quelques mots sur le jeu…"></textarea></label>
+          <fieldset class="filter-group"><legend>Durée <small>en minutes</small></legend><div class="range-fields">
+            <label class="field"><span>Minimum</span><input name="durationMin" type="number" min="0" step="1" placeholder="—"></label>
+            <label class="field"><span>Maximum</span><input name="durationMax" type="number" min="0" step="1" placeholder="—"></label></div></fieldset>
+          <fieldset class="filter-group"><legend>Joueurs</legend><div class="range-fields">
+            <label class="field"><span>Minimum</span><input name="playersMin" type="number" min="1" step="1" placeholder="—"></label>
+            <label class="field"><span>Maximum</span><input name="playersMax" type="number" min="1" step="1" placeholder="—"></label></div></fieldset>
+          <fieldset class="filter-group"><legend>Âge recommandé</legend><div class="range-fields">
+            <label class="field"><span>Minimum</span><input name="ageMin" type="number" min="0" step="1" placeholder="—"></label>
+            <label class="field"><span>Maximum</span><input name="ageMax" type="number" min="0" step="1" placeholder="—"></label></div></fieldset>
+        </div>
+        <div id="game-category-fields" class="form-categories"></div>
+        <p class="form-error" id="game-form-error" role="alert" hidden></p>
+      </div>
+      <div class="modal-actions"><button class="button button-quiet" type="button" data-close="game-dialog">Annuler</button><button class="button button-primary" type="submit">Enregistrer le jeu <span aria-hidden="true">→</span></button></div>
+    </form>
+  </dialog>
+
+  <dialog class="modal modal-wide" id="categories-dialog" aria-labelledby="categories-dialog-title">
+    <div class="modal-heading"><div><p class="eyebrow">PERSONNALISER</p><h2 id="categories-dialog-title">Vos catégories</h2></div>
+      <button class="icon-button" type="button" data-close="categories-dialog" aria-label="Fermer">×</button></div>
+    <div class="modal-body"><p class="modal-intro">Créez vos propres catégories pour classer les jeux comme vous le souhaitez.</p>
+      <div id="category-manager" class="category-manager"></div>
+      <p class="form-error" id="category-error" role="alert" hidden></p>
+    </div>
+    <div class="modal-actions"><button class="button button-primary" type="button" data-close="categories-dialog">Terminé</button></div>
+  </dialog>
+
+  <dialog class="modal" id="import-dialog" aria-labelledby="import-dialog-title">
+    <form id="import-form">
+      <div class="modal-heading"><div><p class="eyebrow">RESTAURER LA BIBLIOTHÈQUE</p><h2 id="import-dialog-title">Importer vos données</h2></div>
+        <button class="icon-button" type="button" data-close="import-dialog" aria-label="Fermer">×</button></div>
+      <div class="modal-body">
+        <p id="import-summary" class="modal-intro"></p>
+        <fieldset class="import-options"><legend>Mode d'importation</legend>
+          <label class="radio-row"><input type="radio" name="import-mode" value="merge" checked><span><strong>Fusionner</strong><small>Ajouter les jeux à votre bibliothèque actuelle.</small></span></label>
+          <label class="radio-row"><input type="radio" name="import-mode" value="replace"><span><strong>Remplacer</strong><small>Remplacer toute la bibliothèque actuelle par le fichier.</small></span></label>
+        </fieldset>
+        <label class="field" id="conflict-option"><span>En cas de jeu déjà présent</span><select name="conflict"><option value="keep">Conserver les données existantes</option><option value="replace">Utiliser les données importées</option></select></label>
+        <p class="warning-note">Cette action modifie les données enregistrées dans ce navigateur.</p>
+        <p class="form-error" id="import-error" role="alert" hidden></p>
+      </div>
+      <div class="modal-actions"><button class="button button-quiet" type="button" data-close="import-dialog">Annuler</button><button class="button button-primary" type="submit">Confirmer l'import</button></div>
+    </form>
+  </dialog>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+</body>
+</html>

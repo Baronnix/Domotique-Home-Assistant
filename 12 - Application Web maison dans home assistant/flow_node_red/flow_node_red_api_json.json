@@ -1,0 +1,320 @@
+[
+  {
+    "id": "a100000000000001",
+    "type": "tab",
+    "label": "API JSON - Applications",
+    "disabled": false,
+    "info": "API de lecture et d'enregistrement des fichiers JSON budget.json et jeux.json."
+  },
+  {
+    "id": "a100000000000002",
+    "type": "http in",
+    "z": "a100000000000001",
+    "name": "GET - Lire une ressource",
+    "url": "/api/:resource",
+    "method": "get",
+    "upload": false,
+    "swaggerDoc": "",
+    "x": 180,
+    "y": 120,
+    "wires": [
+      [
+        "a100000000000003"
+      ]
+    ]
+  },
+  {
+    "id": "a100000000000003",
+    "type": "function",
+    "z": "a100000000000001",
+    "name": "Vérifier ressource + chemin",
+    "func": "// Autoriser uniquement les deux ressources prévues.\n// Le nom de fichier n'est jamais fourni directement par le navigateur.\nconst fichiers = {\n    //budget: \"/homeassistant/www/budget/budget.json\",\n    jeux: \"/homeassistant/www/jeux/bibliotheque-jeux.json\"\n};\n\nconst ressource = msg.req && msg.req.params\n    ? msg.req.params.resource\n    : \"\";\n\nif (!Object.prototype.hasOwnProperty.call(fichiers, ressource)) {\n    msg.statusCode = 404;\n    msg.payload = { ok: false, erreur: \"Ressource inconnue\" };\n    msg.headers = {\n        \"Content-Type\": \"application/json; charset=utf-8\",\n        \"Access-Control-Allow-Origin\": \"*\"\n    };\n    return [null, msg];\n}\n\nmsg.filename = fichiers[ressource];\nmsg.headers = {\n    \"Content-Type\": \"application/json; charset=utf-8\",\n    \"Access-Control-Allow-Origin\": \"*\",\n    \"Cache-Control\": \"no-store\"\n};\nreturn [msg, null];",
+    "outputs": 2,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 430,
+    "y": 120,
+    "wires": [
+      [
+        "a100000000000004"
+      ],
+      [
+        "a100000000000007"
+      ]
+    ]
+  },
+  {
+    "id": "a100000000000004",
+    "type": "file in",
+    "z": "a100000000000001",
+    "name": "Lire le fichier JSON",
+    "filename": "filename",
+    "filenameType": "msg",
+    "format": "utf8",
+    "chunk": false,
+    "sendError": false,
+    "encoding": "none",
+    "allProps": false,
+    "x": 680,
+    "y": 100,
+    "wires": [
+      [
+        "a100000000000005"
+      ]
+    ]
+  },
+  {
+    "id": "a100000000000005",
+    "type": "json",
+    "z": "a100000000000001",
+    "name": "Convertir le texte en JSON",
+    "property": "payload",
+    "action": "",
+    "pretty": false,
+    "x": 920,
+    "y": 100,
+    "wires": [
+      [
+        "a100000000000006"
+      ]
+    ]
+  },
+  {
+    "id": "a100000000000006",
+    "type": "function",
+    "z": "a100000000000001",
+    "name": "Préparer réponse GET",
+    "func": "// Le fichier a été lu et le nœud JSON a converti son contenu.\nmsg.statusCode = 200;\nmsg.headers = {\n    \"Content-Type\": \"application/json; charset=utf-8\",\n    \"Access-Control-Allow-Origin\": \"*\",\n    \"Cache-Control\": \"no-store\"\n};\nreturn msg;",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1150,
+    "y": 100,
+    "wires": [
+      [
+        "a100000000000007"
+      ]
+    ]
+  },
+  {
+    "id": "a100000000000007",
+    "type": "http response",
+    "z": "a100000000000001",
+    "name": "Réponse GET",
+    "statusCode": "",
+    "headers": {},
+    "x": 1390,
+    "y": 120,
+    "wires": []
+  },
+  {
+    "id": "a100000000000008",
+    "type": "http in",
+    "z": "a100000000000001",
+    "name": "PUT - Enregistrer une ressource",
+    "url": "/api/:resource",
+    "method": "put",
+    "upload": false,
+    "skipBodyParsing": false,
+    "swaggerDoc": "",
+    "x": 180,
+    "y": 260,
+    "wires": [
+      [
+        "a100000000000009"
+      ]
+    ]
+  },
+  {
+    "id": "a100000000000009",
+    "type": "function",
+    "z": "a100000000000001",
+    "name": "Valider données + chemin",
+    "func": "// Liste blanche : aucun chemin de fichier ne vient du navigateur.\nconst fichiers = {\n    //budget: \"/homeassistant/www/budget/budget.json\",\n    jeux: \"/homeassistant/www/jeux/bibliotheque-jeux.json\"\n};\n\nconst ressource = msg.req && msg.req.params\n    ? msg.req.params.resource\n    : \"\";\n\nif (!Object.prototype.hasOwnProperty.call(fichiers, ressource)) {\n    msg.statusCode = 404;\n    msg.payload = { ok: false, erreur: \"Ressource inconnue\" };\n    msg.headers = {\n        \"Content-Type\": \"application/json; charset=utf-8\",\n        \"Access-Control-Allow-Origin\": \"*\"\n    };\n    return [null, msg];\n}\n\n// Le corps JSON doit être un tableau ou un objet, pas null ni une valeur primitive.\nconst donnees = msg.payload;\nif (donnees === null || typeof donnees !== \"object\") {\n    msg.statusCode = 400;\n    msg.payload = { ok: false, erreur: \"Corps JSON invalide : un tableau ou un objet est attendu.\" };\n    msg.headers = {\n        \"Content-Type\": \"application/json; charset=utf-8\",\n        \"Access-Control-Allow-Origin\": \"*\"\n    };\n    return [null, msg];\n}\n\nmsg.filename = fichiers[ressource];\nmsg.payload = JSON.stringify(donnees, null, 2);\nmsg._ressourceSauvegardee = ressource;\nreturn [msg, null];",
+    "outputs": 2,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 450,
+    "y": 260,
+    "wires": [
+      [
+        "a10000000000000a"
+      ],
+      [
+        "a10000000000000d"
+      ]
+    ]
+  },
+  {
+    "id": "a10000000000000a",
+    "type": "file",
+    "z": "a100000000000001",
+    "name": "Écraser le fichier JSON",
+    "filename": "filename",
+    "filenameType": "msg",
+    "appendNewline": true,
+    "createDir": true,
+    "overwriteFile": "true",
+    "encoding": "none",
+    "x": 730,
+    "y": 260,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "a10000000000000b",
+    "type": "complete",
+    "z": "a100000000000001",
+    "name": "Après écriture du fichier",
+    "scope": [
+      "a10000000000000a"
+    ],
+    "uncaught": false,
+    "x": 980,
+    "y": 320,
+    "wires": [
+      [
+        "a10000000000000c"
+      ]
+    ]
+  },
+  {
+    "id": "a10000000000000c",
+    "type": "function",
+    "z": "a100000000000001",
+    "name": "Préparer confirmation PUT",
+    "func": "msg.statusCode = 200;\nmsg.headers = {\n    \"Content-Type\": \"application/json; charset=utf-8\",\n    \"Access-Control-Allow-Origin\": \"*\",\n    \"Cache-Control\": \"no-store\"\n};\nmsg.payload = {\n    ok: true,\n    message: \"Données enregistrées\",\n    ressource: msg._ressourceSauvegardee || \"inconnue\"\n};\nreturn msg;",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1220,
+    "y": 320,
+    "wires": [
+      [
+        "a10000000000000d"
+      ]
+    ]
+  },
+  {
+    "id": "a10000000000000d",
+    "type": "http response",
+    "z": "a100000000000001",
+    "name": "Réponse PUT",
+    "statusCode": "",
+    "headers": {},
+    "x": 1450,
+    "y": 260,
+    "wires": []
+  },
+  {
+    "id": "a10000000000000e",
+    "type": "http in",
+    "z": "a100000000000001",
+    "name": "OPTIONS - Prévol navigateur",
+    "url": "/api/:resource",
+    "method": "options",
+    "upload": false,
+    "skipBodyParsing": false,
+    "swaggerDoc": "",
+    "x": 180,
+    "y": 420,
+    "wires": [
+      [
+        "a10000000000000f"
+      ]
+    ]
+  },
+  {
+    "id": "a10000000000000f",
+    "type": "function",
+    "z": "a100000000000001",
+    "name": "Répondre au prévol CORS",
+    "func": "msg.statusCode = 204;\nmsg.headers = {\n    \"Access-Control-Allow-Origin\": \"*\",\n    \"Access-Control-Allow-Methods\": \"GET, POST, PUT, DELETE, OPTIONS\",\n    \"Access-Control-Allow-Headers\": \"Content-Type, Authorization\",\n    \"Access-Control-Max-Age\": \"86400\"\n};\nmsg.payload = \"\";\nreturn msg;",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 470,
+    "y": 420,
+    "wires": [
+      [
+        "a100000000000010"
+      ]
+    ]
+  },
+  {
+    "id": "a100000000000010",
+    "type": "http response",
+    "z": "a100000000000001",
+    "name": "Réponse OPTIONS",
+    "statusCode": "",
+    "headers": {},
+    "x": 760,
+    "y": 420,
+    "wires": []
+  },
+  {
+    "id": "a100000000000011",
+    "type": "catch",
+    "z": "a100000000000001",
+    "name": "Intercepter erreurs fichiers",
+    "scope": [
+      "a100000000000004",
+      "a10000000000000a"
+    ],
+    "uncaught": false,
+    "x": 700,
+    "y": 520,
+    "wires": [
+      [
+        "a100000000000012"
+      ]
+    ]
+  },
+  {
+    "id": "a100000000000012",
+    "type": "function",
+    "z": "a100000000000001",
+    "name": "Formater erreur",
+    "func": "const erreur = msg.error && msg.error.message\n    ? msg.error.message\n    : \"Erreur lors de l'accès au fichier JSON.\";\n\nmsg.statusCode = 500;\nmsg.headers = {\n    \"Content-Type\": \"application/json; charset=utf-8\",\n    \"Access-Control-Allow-Origin\": \"*\"\n};\nmsg.payload = {\n    ok: false,\n    erreur: erreur\n};\nreturn msg;",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 960,
+    "y": 520,
+    "wires": [
+      [
+        "a100000000000013"
+      ]
+    ]
+  },
+  {
+    "id": "a100000000000013",
+    "type": "http response",
+    "z": "a100000000000001",
+    "name": "Réponse erreur",
+    "statusCode": "",
+    "headers": {},
+    "x": 1210,
+    "y": 520,
+    "wires": []
+  }
+]
