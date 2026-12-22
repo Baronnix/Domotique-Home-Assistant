@@ -8,6 +8,10 @@ Ce tutoriel montre comment développer les applications sur un ordinateur, les t
 
 Exemples : suivi des consommations, inventaire de jeux de société, gestion de budget ou contrôleur MIDI.
 
+## 📺 Vidéo
+
+Lien Youtube: [https://www.youtube.com/watch?v=QdKs0i8QT4k](https://www.youtube.com/watch?v=QdKs0i8QT4k)
+
 ## 1. Objectifs
 
 - Héberger plusieurs applications HTML indépendantes.
